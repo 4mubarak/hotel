@@ -273,4 +273,4 @@ For support and questions:
 
 ---
 
-Built with ❤️ using Next.js and Supabase
+Built with ❤️ using Next.js and Supabase# hotel
